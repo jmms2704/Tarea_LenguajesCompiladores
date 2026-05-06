@@ -1,0 +1,3 @@
+Resultados de tiempo - Problema 1
+====================================
+Lenguaje Python: 0.002264 segundos (n=100)
